@@ -1,0 +1,17 @@
+.env
+.env.*
+!.env.example
+keys/
+*.pem
+*.key
+*.db
+*.sqlite*
+sessions.json
+data/
+out/
+config/rules.json
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+node_modules/

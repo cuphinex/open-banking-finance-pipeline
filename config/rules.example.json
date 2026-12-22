@@ -1,0 +1,64 @@
+{
+  "_comment": "Synthetic example rules. Copy to config/rules.json (gitignored) for your own data.",
+  "transfer_patterns": [
+    "transfer to own account",
+    "internal transfer",
+    "savings sweep"
+  ],
+  "categories": [
+    {
+      "name": "Income",
+      "pattern": "salary|payroll|refund"
+    },
+    {
+      "name": "Housing",
+      "pattern": "rent|landlord co"
+    },
+    {
+      "name": "Utilities",
+      "pattern": "power co|water co|telecom"
+    },
+    {
+      "name": "Loans",
+      "pattern": "loan instalment|car finance"
+    },
+    {
+      "name": "Groceries",
+      "pattern": "supermarket|grocer|bakery"
+    },
+    {
+      "name": "Transport",
+      "pattern": "fuel|toll|metro|rideshare"
+    },
+    {
+      "name": "Subscriptions",
+      "pattern": "streaming|cloud storage|ai assistant|music"
+    },
+    {
+      "name": "Dining",
+      "pattern": "restaurant|cafe|pizza"
+    },
+    {
+      "name": "Shopping",
+      "pattern": "online store|electronics|furniture"
+    },
+    {
+      "name": "Health",
+      "pattern": "pharmacy|gym"
+    }
+  ],
+  "fallback_category": "Other",
+  "recurring": {
+    "min_months": 3,
+    "amount_tolerance_pct": 10
+  },
+  "anomaly": {
+    "multiplier": 3,
+    "min_amount_cents": 10000
+  },
+  "opening_balances_cents": {
+    "acc-checking": 150000,
+    "acc-joint": 80000,
+    "acc-card": 0
+  }
+}
