@@ -2,6 +2,8 @@
 
 **Feed your AI agent your bank data safely — even in Europe.**
 
+![Dashboard preview](preview.png)
+
 Pulls balances and transactions via [Enable Banking](https://enablebanking.com) (PSD2) into a local SQLite database, then outputs checked JSON/Markdown reports (categories, recurring charges, anomalies). Credentials stay local, IBANs are masked, and all sample data here is fake.
 
 ## Try it (no bank account needed)
